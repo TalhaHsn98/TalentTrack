@@ -1,0 +1,6 @@
+@TalentTrack.Api_HostAddress = http://localhost:5253
+
+GET {{TalentTrack.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
